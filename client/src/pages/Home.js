@@ -1,6 +1,7 @@
 import React from "react";
 import HStack from '../components/common/hstack';
 import VStack from '../components/common/vstack';
+import BusinessCard from "../components/BusinessCard";
 
 function Home() {
     return (
@@ -22,58 +23,29 @@ function Home() {
                     </VStack>
                 </div>
 
-                <main className="flex-1 p-8">
+                <div className="flex-1 p-8">
                     <h1 className="text-2xl font-bold mb-4">Dentist</h1>
                     <HStack spacing={20} style={{ flexWrap: 'wrap' }}>
-                        <VStack spacing={10} style={{ backgroundColor: 'white', borderRadius: '8px', boxShadow: '0 2px 8px rgba(0,0,0,0.1)', padding: '16px', width: '30%' }}>
-                            <img
-                                src="/doctor1.jpg"
-                                alt="Dr. Jane Cooper"
-                                className="w-full h-40 object-cover rounded-t-lg"
-                            />
-                            <div className="p-4">
-                                <h2 className="text-lg font-semibold">Dr. Jane Cooper</h2>
-                                <p className="text-blue-500">12 Years</p>
-                                <p className="text-gray-500">547 Carrington Trace Drive, Cornelius</p>
-                                <button className="mt-4 px-4 py-2 bg-blue-500 text-white rounded-full hover:bg-blue-600">
-                                    Book Now
-                                </button>
-                            </div>
-                        </VStack>
-
-                        <VStack spacing={10} style={{ backgroundColor: 'white', borderRadius: '8px', boxShadow: '0 2px 8px rgba(0,0,0,0.1)', padding: '16px', width: '30%' }}>
-                            <img
-                                src="/doctor2.jpg"
-                                alt="Dr. Harry Potter"
-                                className="w-full h-40 object-cover rounded-t-lg"
-                            />
-                            <div className="p-4">
-                                <h2 className="text-lg font-semibold">Dr. Harry Potter</h2>
-                                <p className="text-blue-500">20 Years</p>
-                                <p className="text-gray-500">547 Carrington Trace Drive, Cornelius</p>
-                                <button className="mt-4 px-4 py-2 bg-blue-500 text-white rounded-full hover:bg-blue-600">
-                                    Book Now
-                                </button>
-                            </div>
-                        </VStack>
-
-                        <VStack spacing={10} style={{ backgroundColor: 'white', borderRadius: '8px', boxShadow: '0 2px 8px rgba(0,0,0,0.1)', padding: '16px', width: '30%' }}>
-                            <img
-                                src="/doctor3.jpg"
-                                alt="Dr. Swadhin Dhakne"
-                                className="w-full h-40 object-cover rounded-t-lg"
-                            />
-                            <div className="p-4">
-                                <h2 className="text-lg font-semibold">Dr. Swadhin Dhakne</h2>
-                                <p className="text-blue-500">16 Years</p>
-                                <p className="text-gray-500">Near Govt Office, Talegon Pune, India</p>
-                                <button className="mt-4 px-4 py-2 bg-blue-500 text-white rounded-full hover:bg-blue-600">
-                                    Book Now
-                                </button>
-                            </div>
-                        </VStack>
+                        <BusinessCard
+                            imageSrc="/doctor1.jpg"
+                            name="Dr. Jane Cooper"
+                            years={12}
+                            address="547 Carrington Trace Drive, Cornelius"
+                        />
+                        <BusinessCard
+                            imageSrc="/doctor2.jpg"
+                            name="Dr. Harry Potter"
+                            years={20}
+                            address="547 Carrington Trace Drive, Cornelius"
+                        />
+                        <BusinessCard
+                            imageSrc="/doctor3.jpg"
+                            name="Dr. Swadhin Dhakne"
+                            years={16}
+                            address="Near Govt Office, Talegon Pune, India"
+                        />
                     </HStack>
-                </main>
+                </div>
             </HStack>
         </div>
     );

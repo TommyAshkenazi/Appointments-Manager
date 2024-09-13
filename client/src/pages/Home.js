@@ -2,10 +2,10 @@ import React from "react";
 
 function Home() {
     return (
-        <div>
-            <>Hello</>
+        <div className='px-8'>
+          <p>TBD</p>
         </div>
-    )
+      );
 }
 
 export default Home;

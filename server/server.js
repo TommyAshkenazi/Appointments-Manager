@@ -24,8 +24,8 @@ function generateCSRFToken() {
 
 
 app.use(cors({
-  origin: process.env.REACT_APP_CLIENT_URL,
-  credentials: true,
+  // origin: process.env.REACT_APP_CLIENT_URL,
+  // credentials: true,
 }));
 
 // Set up security middleware

@@ -15,16 +15,13 @@ function Home() {
                     />
                     <VStack spacing={10}>
                         <a href="#" className="flex items-center space-x-2 text-blue-500">
-                            <i className="fas fa-tooth"></i> <span>Dentist</span>
-                        </a>
-                        <a href="#" className="flex items-center space-x-2">
-                            <i className="fas fa-heartbeat"></i> <span>Cardiologist</span>
+                            <i className="fas fa-tooth"></i> <span>Barber</span>
                         </a>
                     </VStack>
                 </div>
 
                 <div className="flex-1 p-8">
-                    <h1 className="text-2xl font-bold mb-4">Dentist</h1>
+                    <h1 className="text-2xl font-bold mb-4">Barber</h1>
                     <HStack spacing={20} style={{ flexWrap: 'wrap' }}>
                         <BusinessCard
                             imageSrc="/doctor1.jpg"
